@@ -1,16 +1,16 @@
 # Disease Spread Forecasting using PySpark
 
-## 📌 Overview
+##  Overview
 
 This project predicts infectious disease spread using time-series data and machine learning techniques in Apache Spark.
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * PySpark
 * Apache Spark MLlib
 * Decision Tree Regression
 
-## 🔍 Features
+##  Features
 
 * Time-series lag features (lag_1, lag_7)
 * Rolling averages
@@ -18,23 +18,23 @@ This project predicts infectious disease spread using time-series data and machi
 * Anomaly filtering
 * Distributed ML processing
 
-## 📊 Results
+##  Results
 
 * RMSE: ~8–12
 * R²: ~0.88–0.94
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/ → source code  
 report/ → project report  
 ```
 
-## 📊 Dataset
+##  Dataset
 
 https://www.kaggle.com/datasets/haithemhermessi/infectious-disease-prediction
 
-## 🚀 How to Run
+##  How to Run
 
 ```
 python src/disease_spread_forecasting.py
